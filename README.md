@@ -10,8 +10,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.4-3178C6?logo=typescript&logoColor=fff&style=flat-square)]()
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=fff&style=flat-square)]()
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38BDF8?logo=tailwindcss&logoColor=fff&style=flat-square)]()
-[![tests](https://img.shields.io/badge/tests-82%20passed-22d3ee?style=flat-square)]()
-[![license](https://img.shields.io/badge/license-MIT-8b5cf6?style=flat-square)]()
+[![tests](https://img.shields.io/badge/tests-111%20passed-22d3ee?style=flat-square)]()
+[![CI](https://github.com/GhoshCodes201/gitora/actions/workflows/ci.yml/badge.svg)](https://github.com/GhoshCodes201/gitora/actions/workflows/ci.yml)
 [![live](https://img.shields.io/badge/live%20demo-onrender-22d3ee?style=flat-square)](https://gitora.onrender.com/)
 
 </div>
@@ -60,6 +60,12 @@ Five pillars, each 0–100, weighted into the total:
 | **Collaboration** | × 0.20 | Issues, forks, community engagement — *partial without a token* |
 | **Project Quality** | × 0.20 | README, license, docs, stars/forks, maintenance recency |
 | **Open Source** | × 0.15 | Public repos, external contributions — *partial without a token* |
+
+## 🖥️ Interface
+
+The live demo landing page introduces Gitora's five scoring signals. This screenshot was captured from the deployed site; the profile analyzer itself was unavailable during verification, so the image documents the landing UI rather than a generated scorecard.
+
+![Gitora landing page showing its five developer-intelligence signals](docs/screenshots/gitora-signals.png)
 
 > **Gitora Score is a custom metric created by Gitora based on public GitHub data. It is not
 > affiliated with or endorsed by GitHub, and is a rough estimate, not an official rating.**
